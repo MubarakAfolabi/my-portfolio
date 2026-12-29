@@ -44,10 +44,11 @@ export default async function ProjectDetails({ params }: Props) {
 
         <div className="relative h-100 w-full overflow-hidden rounded-3xl bg-muted">
           <Image
-            src={project.image}
+            src={project.images[0]}
             alt={`${project.title} screenshot`}
-            fill
-            className="object-cover"
+            width={1906}
+            height={962}
+            className="aspect-2/1 w-full rounded-3xl object-cover object-top"
           />
         </div>
 
@@ -104,25 +105,43 @@ export default async function ProjectDetails({ params }: Props) {
               <p className="text-foreground/80 text-lg">
                 {project.description}
               </p>
-              <p className="text-foreground/80 text-lg">
-                [Explain the main challenge and what you built to solve it.]
-              </p>
+              <p className="text-foreground/80 text-lg">{project.challenge}</p>
             </div>
           </div>
 
-          <div className="aspect-4/2 w-full rounded-3xl bg-muted" />
+          <Image
+            src={project.images[1]}
+            alt={`${project.title} screen 2`}
+            width={1906}
+            height={962}
+            className="aspect-2/1 w-full rounded-3xl object-cover object-top"
+          />
 
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
             <div className="flex-1 flex flex-col gap-2">
-              <h3 className="text-2xl lg:text-4xl">[Feature name]</h3>
+              <h3 className="text-2xl lg:text-4xl">{project.feature.name}</h3>
               <p className="text-foreground/80 text-lg">
-                [Short note on this feature and the decision behind it.]
+                {project.feature.note}
               </p>
             </div>
-            <div className="flex-1 aspect-4/2 w-full rounded-3xl bg-muted" />
+            <div className="flex-1">
+              <Image
+                src={project.images[2]}
+                alt={`${project.title} screen 3`}
+                width={1906}
+                height={962}
+                className="aspect-2/1 w-full rounded-3xl object-cover object-top"
+              />
+            </div>
           </div>
 
-          <div className="aspect-4/2 w-full rounded-3xl bg-muted" />
+          <Image
+            src={project.images[3]}
+            alt={`${project.title} screen 4`}
+            width={1906}
+            height={962}
+            className="aspect-2/1 w-full rounded-3xl object-cover object-top"
+          />
         </div>
       </section>
 

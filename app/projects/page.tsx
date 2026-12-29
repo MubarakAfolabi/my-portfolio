@@ -15,7 +15,7 @@ export default function Projects() {
             A collection of things I&apos;ve made, shaped by curiosity,
             problem-solving and care for the details.
           </p>
-          <ul className="flex items-center gap-4 flex-wrap">
+          {/* <ul className="flex items-center gap-4 flex-wrap">
             <li className="flex shrink-0 whitespace-nowrap items-center gap-2 font-semibold border border-foreground text-foreground w-fit py-2 px-4 rounded-full cursor-pointer">
               All
             </li>
@@ -28,7 +28,7 @@ export default function Projects() {
             <li className="flex shrink-0 whitespace-nowrap items-center gap-2 font-semibold border border-foreground text-foreground w-fit py-2 px-4 rounded-full cursor-pointer">
               APIs
             </li>
-          </ul>
+          </ul> */}
         </div>
 
         <ul className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-10">
