@@ -28,12 +28,15 @@ export default function Hero() {
             >
               View projects
             </Link>
-            <Link
-              href="/contact"
+
+            <a
+              href="/idris-mubarak-afolabi-cv.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="font-semibold border border-foreground text-foreground py-4 px-6 rounded-full cursor-pointer"
             >
-              Contact me
-            </Link>
+              My Resume
+            </a>
           </div>
         </div>
 
