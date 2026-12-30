@@ -7,14 +7,15 @@ export type Project = {
   role: string;
   tools: string[];
   preview: string;
-  images: string[]; // path in /public, e.g. "/projects/hostel-ballot.png"
+  images: string[];
   challenge: string;
   feature: {
     name: string;
     note: string;
   };
   liveUrl?: string;
-  codeUrl?: string;
+  backendCodeUrl?: string;
+  frontendCodeUrl?: string;
   featured?: boolean;
 };
 
@@ -42,7 +43,9 @@ export const projects: Project[] = [
       note: "Paste a public GitHub link and it's indexed in the background. It stays private to your browser and is deleted after 24 hours.",
     },
     liveUrl: "https://codebase-assistant-frontend-pied.vercel.app/",
-    codeUrl: "https://github.com/MubarakAfolabi/codebase-assistant",
+    backendCodeUrl: "https://github.com/MubarakAfolabi/codebase-assistant",
+    frontendCodeUrl:
+      "https://github.com/MubarakAfolabi/codebase-assistant-frontend",
     featured: true,
   },
   {
@@ -67,8 +70,38 @@ export const projects: Project[] = [
       name: "Upload your own documents",
       note: "Add a PDF, text or Markdown file and ask questions about it. It's private to your browser and deleted after 24 hours.",
     },
-    liveUrl: "", // paste your live link
-    codeUrl: "", // paste your backend repo link
+    liveUrl: "https://policy-assistant-frontend-roan.vercel.app/",
+    backendCodeUrl: "https://github.com/MubarakAfolabi/policy-assistant",
+    frontendCodeUrl:
+      "https://github.com/MubarakAfolabi/policy-assistant-frontend",
+    featured: true,
+  },
+  {
+    slug: "odin-book",
+    title: "Odin Book",
+    description:
+      "A social app for sharing posts, following people and sending direct messages.",
+    category: "Full Stack",
+    year: "2026",
+    role: "Full-Stack Developer",
+    tools: ["Next.js", "TypeScript", "Express", "Prisma", "PostgreSQL"],
+    preview: "/projects/odin-book/preview.png",
+
+    images: [
+      "/projects/odin-book/image-1.png",
+      "/projects/odin-book/image-2.png",
+      "/projects/odin-book/image-3.png",
+      "/projects/odin-book/image-4.png",
+    ],
+    challenge:
+      "The frontend and API are separate apps, but users need to stay signed in across both. I used Passport.js sessions stored in PostgreSQL, with Next.js forwarding API requests to the backend.",
+    feature: {
+      name: "Direct messages",
+      note: "Start a conversation and see how many messages are unread, so new replies are easy to spot.",
+    },
+    liveUrl: "http://odin-book-alpha.vercel.app/",
+    backendCodeUrl: "https://github.com/MubarakAfolabi/odin-book-api",
+    frontendCodeUrl: "https://github.com/MubarakAfolabi/odin-book",
     featured: true,
   },
 ];

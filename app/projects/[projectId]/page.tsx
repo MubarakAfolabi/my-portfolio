@@ -42,15 +42,14 @@ export default async function ProjectDetails({ params }: Props) {
 
         <h1 className="text-5xl lg:text-7xl">{project.title}</h1>
 
-        <div className="relative h-100 w-full overflow-hidden rounded-3xl bg-muted">
-          <Image
-            src={project.images[0]}
-            alt={`${project.title} screenshot`}
-            width={1906}
-            height={962}
-            className="aspect-2/1 w-full rounded-3xl object-cover object-top"
-          />
-        </div>
+        <Image
+          src={project.images[0]}
+          alt={`${project.title} screenshot`}
+          width={2880}
+          height={2000}
+          sizes="(max-width: 1200px) 100vw, 1200px"
+          className="w-full h-auto rounded-3xl"
+        />
 
         <div className="flex flex-col md:flex-row md:justify-between md:items-center md:flex-wrap md:mt-5 gap-4">
           <div>
@@ -82,14 +81,24 @@ export default async function ProjectDetails({ params }: Props) {
                   Live Site <MoveUpRight size={14} aria-hidden />
                 </a>
               )}
-              {project.codeUrl && (
+              {project.frontendCodeUrl && (
                 <a
-                  href={project.codeUrl}
+                  href={project.frontendCodeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-lg border-b-2 border-primary w-fit"
                 >
-                  Code <MoveUpRight size={14} aria-hidden />
+                  Frontend <MoveUpRight size={14} aria-hidden />
+                </a>
+              )}
+              {project.backendCodeUrl && (
+                <a
+                  href={project.backendCodeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-lg border-b-2 border-primary w-fit"
+                >
+                  Backend <MoveUpRight size={14} aria-hidden />
                 </a>
               )}
             </div>
